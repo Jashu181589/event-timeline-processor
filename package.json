@@ -1,0 +1,28 @@
+{
+  "name": "event-timeline-processor",
+  "version": "1.0.0",
+  "description": "Lightweight Node.js CLI utility for processing event timelines using uuid and dayjs",
+  "main": "src/cli.js",
+  "bin": {
+    "event-timeline": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "uuid",
+    "dayjs",
+    "events",
+    "timeline",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dayjs": "1.11.9",
+    "uuid": "8.3.1"
+  }
+}

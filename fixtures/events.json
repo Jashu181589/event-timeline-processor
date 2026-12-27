@@ -1,0 +1,36 @@
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440001",
+    "title": "Database Migration Completed",
+    "category": "deployment",
+    "description": "Applied schema v42 to primary cluster",
+    "timestamp": "2026-12-20T10:15:00Z",
+    "status": "success",
+    "source": "ci-pipeline"
+  },
+  {
+    "title": "Cache Warmup Started",
+    "category": "operations",
+    "description": "Preloading product catalog keys into Redis",
+    "timestamp": "2026-12-20T09:45:00Z",
+    "status": "info",
+    "source": "worker-node-1"
+  },
+  {
+    "title": "Elevated Latency Detected",
+    "category": "monitoring",
+    "description": "P95 response time exceeded 450ms for 2 minutes",
+    "timestamp": "2026-12-21T14:30:00Z",
+    "status": "warn",
+    "source": "metrics-collector"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440002",
+    "title": "Canary Rollout Verified",
+    "category": "deployment",
+    "description": "All canary health probes passed",
+    "timestamp": "2026-12-21T16:00:00Z",
+    "status": "success",
+    "source": "ci-pipeline"
+  }
+]
